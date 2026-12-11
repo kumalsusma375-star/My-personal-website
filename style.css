@@ -1,0 +1,122 @@
+
+/* Basic website settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Website heading */
+header {
+    background-color: #987c93;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Navigation menu */
+nav {
+    background-color:#646087;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f5d77b;
+}
+
+/* Main content */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* Homepage image and text */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero img {
+    width: 50%;
+    max-width: 550px;
+    border-radius: 12px;
+}
+
+/* Button */
+.button {
+    display: inline-block;
+    background-color: #245c46;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background-color: #183d30;
+}
+
+/* Content cards */
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #183d30;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
